@@ -11,7 +11,8 @@
     "hourly_high": 20,
     "hourly_unit": "drivers",
     "source_url": "https://sierevents.com/racing-simulator-rental-for-events-in-los-angeles/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Trade show booth entertainment | Corporate office party | Conference ballroom activities | Brand activation in Los Angeles"
   },
   {
     "name": "Flight simulator",
@@ -25,7 +26,8 @@
     "hourly_high": 15,
     "hourly_unit": "guests",
     "source_url": "https://sierevents.com/flight-simulator-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Flight simulator rental for events"
   },
   {
     "name": "Surf simulator",
@@ -39,7 +41,8 @@
     "hourly_high": 30,
     "hourly_unit": "guests",
     "source_url": "https://sierevents.com/surfing-simulator/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Trade show booth entertainment | Brand activation in Los Angeles"
   },
   {
     "name": "AI photo booth",
@@ -53,7 +56,8 @@
     "hourly_high": 60,
     "hourly_unit": "portraits",
     "source_url": "https://sierevents.com/ai-photo-booth-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Trade show booth entertainment | Corporate office party | Conference ballroom activities | Brand activation in Los Angeles"
   },
   {
     "name": "VR soccer",
@@ -67,7 +71,8 @@
     "hourly_high": 15,
     "hourly_unit": "guests",
     "source_url": "https://sierevents.com/virtual-reality-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Head-to-head sports challenge"
   },
   {
     "name": "Snowboard simulator",
@@ -81,7 +86,8 @@
     "hourly_high": 30,
     "hourly_unit": "turns",
     "source_url": "https://sierevents.com/snowboard-simulator-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Winter festival"
   },
   {
     "name": "Truck simulator",
@@ -95,7 +101,8 @@
     "hourly_high": 20,
     "hourly_unit": "guests",
     "source_url": "https://sierevents.com/truck-simulator-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Logistics trade show booth"
   },
   {
     "name": "VR zombie shooter",
@@ -109,7 +116,8 @@
     "hourly_high": null,
     "hourly_unit": null,
     "source_url": "https://sierevents.com/vr-zombie-shooter-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Halloween party"
   },
   {
     "name": "Projection soccer",
@@ -123,7 +131,8 @@
     "hourly_high": 60,
     "hourly_unit": "shots",
     "source_url": "https://sierevents.com/soccer-simulator-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Soccer fan zone"
   },
   {
     "name": "Sit-down soccer",
@@ -137,7 +146,8 @@
     "hourly_high": null,
     "hourly_unit": null,
     "source_url": "https://sierevents.com/sit-down-soccer-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Corporate office party"
   },
   {
     "name": "Shooting range",
@@ -151,7 +161,8 @@
     "hourly_high": null,
     "hourly_unit": null,
     "source_url": "https://sierevents.com/shooting-range-rental/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Target game tournament"
   },
   {
     "name": "Custom VR",
@@ -165,7 +176,8 @@
     "hourly_high": null,
     "hourly_unit": null,
     "source_url": "https://sierevents.com/custom-vr-experiences/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Product demo"
   },
   {
     "name": "AI networking",
@@ -179,6 +191,7 @@
     "hourly_high": null,
     "hourly_unit": null,
     "source_url": "https://sierevents.com/ai-networking-for-events/",
-    "checked_utc": "2026-12-18"
+    "checked_utc": "2026-12-18",
+    "example_use_cases": "Conference ballroom activities"
   }
 ]
